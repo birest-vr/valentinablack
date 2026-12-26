@@ -110,9 +110,9 @@ body.menu-open{overflow:hidden}
 .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
 .tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-2);background:rgba(29,185,84,.1);border:1px solid rgba(29,185,84,.25);border-radius:999px;padding:6px 12px}
 .post-back{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--accent-2);margin-top:20px}
-.post-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:36px 0}
+.post-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:36px 0}
 .post-gallery img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;box-shadow:0 14px 30px -10px rgba(0,0,0,.3);cursor:zoom-in}
-@media (max-width:480px){ .post-gallery{grid-template-columns:1fr 1fr;gap:10px} }
+@media (max-width:480px){ .post-gallery{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px} }
 .lightbox-overlay{position:fixed;inset:0;background:rgba(6,4,8,.95);z-index:1000;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .2s ease;overflow:hidden}
 .lightbox-overlay.open{opacity:1;visibility:visible}
 .lightbox-img{position:relative;z-index:1;max-width:90vw;max-height:84vh;object-fit:contain;border-radius:6px;box-shadow:0 30px 70px -20px rgba(0,0,0,.7);cursor:zoom-in;touch-action:none;transform-origin:center center;transition:transform .18s ease;user-select:none}
