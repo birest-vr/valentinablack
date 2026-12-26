@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://valentinablack.com/biography.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -242,8 +242,664 @@
   </url>
   <url>
     <loc>https://valentinablack.com/press-archive.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref01-cover.jpg</image:loc>
+      <image:title>Miss Italia 1939-2009 book cover, Mondadori, testi di Edmondo Berselli</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref01-backcover.jpg</image:loc>
+      <image:title>Miss Italia 1939-2009 book back cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref01-letter.jpg</image:loc>
+      <image:title>Letter from Mondadori Marketing, 9 September 2009, confirming inclusion in the book's Albo d'Oro</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref01-albo-doro-2000.jpg</image:loc>
+      <image:title>Albo d'Oro page 289 of the book, year 2000, listing Miss Veneto Serugeri Valentina</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-schedina-senza-veli.jpg</image:loc>
+      <image:title>Schedina senza veli article, 20 December 2002, with photo of Valentina and Robbie Williams</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-schedina-article-closeup.jpg</image:loc>
+      <image:title>Close-up of Schedina senza veli, L'Arena, 20 December 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-schedina-senza-veli-fullpage.jpg</image:loc>
+      <image:title>Schedina senza veli full newspaper page, 20 December 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-robbie-williams-photo.jpg</image:loc>
+      <image:title>Photo of Valentina with Robbie Williams backstage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-larena-fullpage-p45.jpg</image:loc>
+      <image:title>L'Arena full newspaper page, Spettacoli section, 20 December 2002, page 45</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref03-unmese.jpg</image:loc>
+      <image:title>Il richiamo della passerella article, Un Mese a Verona, July 2001</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref03-unmese-cover.jpg</image:loc>
+      <image:title>Un Mese a Verona magazine cover, Anno 5 Numero 7, Luglio 2001</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-tvsorrisi-cover.jpg</image:loc>
+      <image:title>TV Sorrisi e Canzoni cover, n.37, 10-16 September 2000, Miss Italia 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-visto.jpg</image:loc>
+      <image:title>Visto magazine, September 2000, Inseguono la Zanin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-visto-regioni-spread.jpg</image:loc>
+      <image:title>Visto magazine, full regional roundup spread, September 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-tvsorrisi.jpg</image:loc>
+      <image:title>TV Sorrisi e Canzoni, September 2000, Indovina la più bella</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-visto-cover.jpg</image:loc>
+      <image:title>Visto magazine cover, n.36, 8 September 2000, A Miss Italia la sfida delle regioni</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-gazzettaparma-7sett-frontpage.jpg</image:loc>
+      <image:title>Gazzetta di Parma special section front page, 7 September 2000, Verso la finale</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-gazzettaparma-7sett.jpg</image:loc>
+      <image:title>Gazzetta di Parma, 7 September 2000, Le Cento Pretendenti</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-gazzettaparma-7sett-dettaglio.jpg</image:loc>
+      <image:title>Gazzetta di Parma, 7 September 2000, Le Cento Pretendenti, detail with masthead</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-gazzettaparma-7sett-valentina.jpg</image:loc>
+      <image:title>Gazzetta di Parma, 7 September 2000, close-up of Valentina Serugeri's entry</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-miss-veneto-group-hires.jpg</image:loc>
+      <image:title>Group photo of Miss Italia 2000 Veneto regional finalists in sashes, high resolution</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-cotonella-closeup-hires.jpg</image:loc>
+      <image:title>Close-up of Miss Italia 2000 Veneto finalist wearing the Cotonella sash, high resolution</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-runway-solo-hires.jpg</image:loc>
+      <image:title>Solo runway photo, Miss Italia 2000 Veneto regional finalist, high resolution</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04-gazzettaparma-12sett.jpg</image:loc>
+      <image:title>Gazzetta di Parma front page, 12 September 2000, Miss Italia final results</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref05-miren-accredito.jpg</image:loc>
+      <image:title>Miren International official Miss Italia accreditation letter, August 2000, addressed to Valentina Serugeri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04c-salsomaggiore-enzo-mirigliani.jpg</image:loc>
+      <image:title>Personal photo with Enzo Mirigliani at the Miss Italia 2000 finals, Salsomaggiore Terme</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04c-salsomaggiore-group.jpg</image:loc>
+      <image:title>Group photo of Miss Italia 2000 finalists, Salsomaggiore Terme</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04c-miss-cinema-veneto-walk.jpg</image:loc>
+      <image:title>Runway photo, Miss Cinema Veneto sash, Miss Italia 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04c-sanbenedetto-prefinali.jpg</image:loc>
+      <image:title>Photo from the Miss Italia 2000 pre-finals, San Benedetto del Tronto</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04d-cantalago-2000-group1.jpg</image:loc>
+      <image:title>Group photo, Cantalago 2000, Miss Italia regional selection</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04d-cantalago-2000-lineup.jpg</image:loc>
+      <image:title>Lineup photo, Cantalago 2000, Miss Italia regional selection</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04d-cantalago-2000-group2.jpg</image:loc>
+      <image:title>Second group photo, Cantalago 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04d-cotonella-closeup.jpg</image:loc>
+      <image:title>Close-up wearing a Cotonella sash</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04d-cotonella-group3.jpg</image:loc>
+      <image:title>Group photo with Cotonella branding, event not confirmed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04d-cotonella-group4.jpg</image:loc>
+      <image:title>Second group photo with Cotonella branding, event not confirmed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04e-rai-valentina-zamparo-crowning.jpg</image:loc>
+      <image:title>Miss Italia 2000 final on RAI International: Valentina Serugeri applauding immediately to the left of the winner Tania Zamparo, who wears the crown</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04e-rai-valentina-zamparo-2.jpg</image:loc>
+      <image:title>Valentina Serugeri, left, next to Miss Italia 2000 winner Tania Zamparo, right, RAI International broadcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04e-rai-valentina-zamparo-1.jpg</image:loc>
+      <image:title>Close-up of Valentina Serugeri, left, and Tania Zamparo, right, Miss Italia 2000, RAI International</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-miss-italia-1.jpg</image:loc>
+      <image:title>Miss Italia 2000 final, opening choreography on stage, Rai Uno</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-miss-italia-2.jpg</image:loc>
+      <image:title>Miss Italia 2000 finalists dancing, seen from above, Rai Uno</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-miss-italia-3.jpg</image:loc>
+      <image:title>Miss Italia 2000 stage at Salsomaggiore, Rai Uno</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-miss-italia-4.jpg</image:loc>
+      <image:title>Miss Italia 2000 finalists dancing, Rai Uno</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-miss-italia-6.jpg</image:loc>
+      <image:title>Miss Italia 2000 stage with the finalists, Rai Uno</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref04c-sashes-collection.jpg</image:loc>
+      <image:title>Recent staged photo of Valentina's personal collection of pageant sashes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref29-domenica-in-rai-uno.jpg</image:loc>
+      <image:title>Valentina Serugeri on Rai Uno during the Domenica In telephone game, with the answers Veneto, Lombardia and Calabria on screen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-domenica-in-2.jpg</image:loc>
+      <image:title>Close-up of Valentina Serugeri on Domenica In</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-domenica-in-3.jpg</image:loc>
+      <image:title>Valentina Serugeri smiling on Domenica In</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-domenica-in-4.jpg</image:loc>
+      <image:title>Domenica In studio, Valentina Serugeri on the right in blue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-quelli-che-1.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio choreography, Rai Due, Valentina in the Inter shirt</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-quelli-che-2.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio dance, Rai Due</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-quelli-che-3.jpg</image:loc>
+      <image:title>Valentina in the Inter shirt dancing on Quelli Che Il Calcio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-quelli-che-4.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio choreography on the blue-lit stage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-quelli-che-5.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio choreography in red</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-quelli-che-6.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio choreography with feather boas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-craig-david-backstage.jpg</image:loc>
+      <image:title>Valentina with Craig David backstage at Quelli Che Il Calcio, 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-milly-carlucci-backstage.jpg</image:loc>
+      <image:title>Valentina with Milly Carlucci backstage at Quelli Che Il Calcio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-francesco-renga-backstage.jpg</image:loc>
+      <image:title>Valentina with Francesco Renga backstage at Quelli Che Il Calcio, 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref02-marcus-schenkenberg.jpg</image:loc>
+      <image:title>Valentina with Marcus Schenkenberg before Quelli Che Il Calcio, 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-veline-1.jpg</image:loc>
+      <image:title>Veline, Canale 5: on-screen caption Valentina Serugeri, Verona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-veline-2.jpg</image:loc>
+      <image:title>Valentina Serugeri, no. 4, interviewed on Veline</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-veline-4.jpg</image:loc>
+      <image:title>Close-up of Valentina Serugeri on Veline</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-veline-3.jpg</image:loc>
+      <image:title>Valentina Serugeri dancing on Veline, Canale 5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-giramondo-1.jpg</image:loc>
+      <image:title>Title of the travel programme Gira... Giramondo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/tv-giramondo-2.jpg</image:loc>
+      <image:title>Gira... Giramondo, filming in Kenya</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref26c-altro-giornale-2000.jpg</image:loc>
+      <image:title>Bellezze al Palio, eletta la Miss, L'Altro Giornale, 1 June 2000, page 12</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref27c-agenda-2002.jpg</image:loc>
+      <image:title>L'Agenda, 29 August 2002, page 15: Valentina Serugeri, Miss Veneto 2000, guest of the evening</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref34-larena-29ago2002-page.jpg</image:loc>
+      <image:title>L'Arena page 15, Thursday 29 August 2002, with the masthead</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-stop.jpg</image:loc>
+      <image:title>Stop magazine cover, 18 October 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-stop-oroscopo.jpg</image:loc>
+      <image:title>Stop magazine, page 35, 2003 horoscope special with Schedine in Christmas costumes</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-schedine-feature.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio schedine feature, byline Bruno Giron, listing the nine schedine including Valentina</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-evatremila.jpg</image:loc>
+      <image:title>Eva Tremila Express, Le Schedine, January 2003</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-evatremila-cover.jpg</image:loc>
+      <image:title>Eva Tremila Express magazine cover, N.3, 17 Gennaio 2003</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-evatremila-fullpage.jpg</image:loc>
+      <image:title>Eva Tremila Express full page, Le dive di domani, page 57</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-evatremila-detail.jpg</image:loc>
+      <image:title>Close-up crop of the Eva Tremila Express group photo and caption naming Valentina Serugari</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-palestra-university-fighting.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio schedine visiting Stefania Bianchini's gym, publication not identified</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-schedine-natale.jpg</image:loc>
+      <image:title>Quelli Che Il Calcio schedine in Christmas costumes, publication not identified</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-backstage-craig-david.jpg</image:loc>
+      <image:title>Personal backstage photo with singer Craig David, November 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-backstage-milly-carlucci.jpg</image:loc>
+      <image:title>Personal backstage photo with TV host Milly Carlucci, December 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-backstage-robbie-williams.jpg</image:loc>
+      <image:title>Personal backstage photo with Robbie Williams, December 2002, in the white and silver Christmas Schedine costume</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-backstage-rai-milano.jpg</image:loc>
+      <image:title>Personal backstage photo at RAI Milano, Quelli Che Il Calcio, 2002/2003</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-backstage-francesco-renga.jpg</image:loc>
+      <image:title>Personal backstage photo with singer Francesco Renga</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref07-backstage-marcus-schenkenberg.jpg</image:loc>
+      <image:title>Personal backstage photo with model Marcus Schenkenberg</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref08-mondiali-ciclismo.jpg</image:loc>
+      <image:title>Elette le sei miss dei mondiali di ciclismo article</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref08-sfilata-hollywood.jpg</image:loc>
+      <image:title>Mondiali, sfilata di miss all'Hollywood article, byline Marco Marchesini</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref08-corriere-veneto-fullpage.jpg</image:loc>
+      <image:title>Corriere del Veneto full newspaper page, Verona edition, 4 Maggio 2004, page 7</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref08-group-photo-enlarged.jpg</image:loc>
+      <image:title>Enlarged crop of the Rana/Testi/Moser group photo with the six miss finalists</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-villavenier-trafiletto.jpg</image:loc>
+      <image:title>Valentina, la bellezza del rock trafiletto, L'Arena, 24 January 2009</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-larena-fullpage-p52-24gen.jpg</image:loc>
+      <image:title>L'Arena full newspaper page, Giorno e Notte, 24 January 2009, page 52</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-larena-24gen2009-date.jpg</image:loc>
+      <image:title>L'Arena masthead, Saturday 24 January 2009</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-bellezza-rock-article.jpg</image:loc>
+      <image:title>Valentina, la bellezza del rock article, L'Arena, 27 February 2009</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-larena-fullpage-p52.jpg</image:loc>
+      <image:title>L'Arena full newspaper page, Giorno e Notte, 27 February 2009, page 52</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-larena-27feb-closeup.jpg</image:loc>
+      <image:title>Close-up of Valentina Black, la bellezza del rock, L'Arena, 27 February 2009</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-cantine-valentina-panel.jpg</image:loc>
+      <image:title>Le Cantine dell'Arena programme, Friday 27 February: Valentina Black Trio plus Manuel Carli, funky/rock</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-cantine-programme.jpg</image:loc>
+      <image:title>Le Cantine dell'Arena, Verona, printed programme with the concerts of 24, 26 and 27 February</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-cantine-programme-cover.jpg</image:loc>
+      <image:title>Cover of the programme of Le Cantine de l'Arena, music brasserie, January - February 2009</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-cantine-programme-back.jpg</image:loc>
+      <image:title>Back cover of the programme of Le Cantine de l'Arena, Piazzetta Scalette Rubiani 1, Verona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref10-arena-bellezza-rock.jpg</image:loc>
+      <image:title>Majakovskij funk/rock evening with il trio Black article, L'Arena, 13 November 2009</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref06-domenicaroma-p01.jpg</image:loc>
+      <image:title>Domenica Roma, March 2009, page 1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref06-domenicaroma-sommario.jpg</image:loc>
+      <image:title>Domenica Roma, March 2009, Sommario page</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref06-domenicaroma-editoriale.jpg</image:loc>
+      <image:title>Domenica Roma, March 2009, editorial by Mauro Crisari</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref06-domenicaroma-p18-19.jpg</image:loc>
+      <image:title>Domenica Roma, March 2009, pages 18-19</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref06-domenicaroma-p20-21.jpg</image:loc>
+      <image:title>Domenica Roma, March 2009, pages 20-21</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref12-alpha-maedchen-poster.jpg</image:loc>
+      <image:title>Alpha Maedchen event poster, Suxul Ingolstadt, 23 March 2013, headlined by Valentina Black</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref12-alpha-maedchen-resident-advisor.jpg</image:loc>
+      <image:title>Resident Advisor event page for Alpha Maedchen at Suxul, Ingolstadt, line-up Valentina Black, Tanja Spielvogel, Marla Singha</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref12-nye-batschkapp-poster.jpg</image:loc>
+      <image:title>New Years Eve BY Awake poster, Batschkapp Frankfurt, 31 December 2013: Fritz Kalkbrenner with Valentina Black on the bill</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref12-nye-batschkapp-resident-advisor.jpg</image:loc>
+      <image:title>Resident Advisor event page, New Years Eve BY Awake, Batschkapp Frankfurt, line-up including Fritz Kalkbrenner and Valentina Black</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref12-nye-stage-timetable.jpg</image:loc>
+      <image:title>Stage timetable, New Years Eve BY Awake, Frankfurt: Less Hate and Valentina Black, 05:00 to 06:30</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref28-beatport-news-2012.jpg</image:loc>
+      <image:title>Beatport News, 14 December 2012, by Ken Taylor: New exclusives from Morgan Page, Stefan Dabruck, Valentina Black, Ivan Masa and more</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref28-beatport-news-more.jpg</image:loc>
+      <image:title>Beatport News sidebar: New exclusives from MiniCoolBoyz, Tomcraft, Valentina Black, EDX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-traxsource-no2.jpg</image:loc>
+      <image:title>Traxsource Top 10: number 2, Everywhere You Go, Valentina Black, Dantiez, D-Vine Sounds</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-traxsource-top10-tracks.jpg</image:loc>
+      <image:title>Traxsource Top 10 Tracks, February 2016: number 4, Everywhere You Go, Valentina Black, Dantiez</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-beatport-house-top100.jpg</image:loc>
+      <image:title>Beatport House Top 100, March 2016: number 94, Everywhere You Go, Valentina Black, Dantiez, Curtis Gabriel remix</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-traxsource-house-top10.jpg</image:loc>
+      <image:title>Traxsource House Top 10, April 2016: number 9, Everywhere You Go, Valentina Black, Dantiez, D-Vine Sounds</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-shazam-romania-top100.jpg</image:loc>
+      <image:title>Shazam Top 100 Romania, April 2016: number 76, Everywhere You Go (Curtis Gabriel Remix)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-sam-divine-dj-chart.jpg</image:loc>
+      <image:title>Sam Divine March Bizzness 2016 DJ chart on Traxsource: number 1, Everywhere You Go, Valentina Black, Dantiez Saunderson, Khila</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-my-detroit-players-42.jpg</image:loc>
+      <image:title>Traxsource Deep House Top 100, March 2016: number 42, My Detroit Players, Less Hate, Valentina Black</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref14-my-detroit-players-59.jpg</image:loc>
+      <image:title>Traxsource Deep House Top 100, March 2016: My Detroit Players between numbers 58 and 60</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref15-bbc-1xtra-music-played.jpg</image:loc>
+      <image:title>BBC website, BBC Radio 1Xtra programme page: Valentina Black, Dantiez Saunderson and Khila, Everywhere You Go (Curtis Gabriel remix), in the list of music played</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref15-bbc-1xtra-now-playing.jpg</image:loc>
+      <image:title>Tweet from BBC 1Xtra Music Bot, 24 February 2016: Now Playing Valentina Black, Dantiez Saunderson, Everywhere you Go</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref15-spotify-credits.jpg</image:loc>
+      <image:title>Spotify credits for Everywhere You Go, Curtis Gabriel Remix: Dantiez, Khila and Valentina Black, main artists; source D-Vine Sounds</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref26-tivoli-grado.jpg</image:loc>
+      <image:title>Tivoli by Night poster, Grado, 3 August 2017, Valentina Black</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref26-splatter-sandra.jpg</image:loc>
+      <image:title>Splatter event poster, Valentina Black DJ set, 21 May, Sandra, Verona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref25-tunnel-fm.jpg</image:loc>
+      <image:title>Tunnel FM exclusive guest mix artwork, Valentina Black, October 2014</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref25-athena-electronik.jpg</image:loc>
+      <image:title>Athena Electronik Podcast Italia 13, Valentina Black, Mixcloud, October 2014</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref15-bob-sinclar-388.jpg</image:loc>
+      <image:title>Mixcloud, Bob Sinclar Radio Show 388, playing Everywhere You Go (Curtis Gabriel remix) at 12:07</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref21-miss-garden-circus-photo.jpg</image:loc>
+      <image:title>Le miss premiate a Desenzano, three women in pageant sashes, L'Arena 4 September 2001</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref21-larena-fullpage-p26.jpg</image:loc>
+      <image:title>L'Arena full newspaper page, Cronaca del Garda-Baldo, 4 September 2001, page 26</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref22-miss-mondiali-photo.jpg</image:loc>
+      <image:title>Miss Mondiali article naming Valentina Seruggeri as top vote-getter, L'Arena 29 March 2004</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref22-larena-fullpage-p8.jpg</image:loc>
+      <image:title>L'Arena full newspaper page, Cronaca, 29 March 2004, page 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref23-majakovskji-soul-rock-photo.jpg</image:loc>
+      <image:title>Miscela di soul e rock in stile Valentina Black article, L'Arena, 30 January 2010</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref23-larena-fullpage-p52-30gen.jpg</image:loc>
+      <image:title>L'Arena full newspaper page, Giorno e Notte, 30 January 2010, page 52</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref35-larena-1999-top.jpg</image:loc>
+      <image:title>L'Arena, 20 January 1999, page 15: La miss va a scuola dalle suore, with Valentina Serugeri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref35-larena-1999-close.jpg</image:loc>
+      <image:title>Close-up of the L'Arena article of 20 January 1999 with the winners Valentina Serugeri and Alessandro Tita</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref35-larena-1999-page.jpg</image:loc>
+      <image:title>L'Arena full page 15, 20 January 1999</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref36-larena-31ago2000.jpg</image:loc>
+      <image:title>Sara e Valentina, continua il sogno di miss Italia, 31 August 2000, page 31</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref36-larena-31ago2000-text.jpg</image:loc>
+      <image:title>Close-up of the text, 31 August 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref36-larena-31ago2000-photo.jpg</image:loc>
+      <image:title>Close-up of the photo, Valentina Serugeri last on the right, Cantalago 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref37-ragazza-da-copertina.jpg</image:loc>
+      <image:title>Valentina, ragazza da copertina, article by Stefano Joppi with photo of Valentina Serugeri wearing the Miss Cinema sash</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref38-reginetta-europa.jpg</image:loc>
+      <image:title>La più bella della scuola in lizza per diventare reginetta d'Europa, L'Arena, 23 June 2001</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref38-larena-23giu2001-page.jpg</image:loc>
+      <image:title>L'Arena full page 16, 23 June 2001</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref38-larena-23giu2001-detail.jpg</image:loc>
+      <image:title>L'Arena, 23 June 2001, lower half of page 16</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref38-larena-23giu2001-photo1.jpg</image:loc>
+      <image:title>Portrait of Valentina Serugeri printed in L'Arena, 23 June 2001</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref38-larena-23giu2001-photo2.jpg</image:loc>
+      <image:title>Second photo of Valentina Serugeri printed in L'Arena, 23 June 2001</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref39-nuova-velina.jpg</image:loc>
+      <image:title>Sarà lei la nuova velina?, L'Arena, 19 June 2002, with portrait of Valentina Serugeri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref39-larena-page16.jpg</image:loc>
+      <image:title>L'Arena page 16 with the masthead</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref39-larena-date-fold.jpg</image:loc>
+      <image:title>The page folded to show the date on its other side: 19 June 2002</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref39-larena-19giu2002-date.jpg</image:loc>
+      <image:title>Close-up of the date, Wednesday 19 June 2002, page 15</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref40-jimmy-carl-black-2008.jpg</image:loc>
+      <image:title>Jimmy Carl Black, il blues in punta di bacchetta, L'Arena, 13 August 2008: review of Freedom Jazz Dance with Valentina Black on organ and vocals</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref41-rock-mozzafiato.jpg</image:loc>
+      <image:title>Il rock mozzafiato di Valentina Black, L'Arena, November 2008, concert at the Dubliners in Villafranca</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref42-schedina-cantante.jpg</image:loc>
+      <image:title>Valentina Black, la schedina diventata cantante, L'Arena, 9 April 2010, page 59</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref42-larena-9apr2010-page.jpg</image:loc>
+      <image:title>L'Arena full page 59, 9 April 2010</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref43-liberta-miss-italia-2000.jpg</image:loc>
+      <image:title>Gli speciali di Libertà, Miss Italia 2000, front page, 4 September 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref43-liberta-detail.jpg</image:loc>
+      <image:title>Libertà special, 4 September 2000, detail: Una serata di emozioni</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref44-larena-miss-sorriso.jpg</image:loc>
+      <image:title>Miss Sorriso la più bella d'Italia, L'Arena, 12 September 2000, crowning of Tania Zamparo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref44-larena-12sett2000-frontpage.jpg</image:loc>
+      <image:title>L'Arena front page, 12 September 2000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref46-miss-italia-2000-ad.jpg</image:loc>
+      <image:title>Newspaper advertisement with Miss Italia 2000 Tania Zamparo and the finalists on stage</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref46-miss-italia-2000-ad-detail.jpg</image:loc>
+      <image:title>Detail of the finalists in the Miss Italia 2000 advertisement</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref45-la-veronese-valentina-black.jpg</image:loc>
+      <image:title>Newspaper photo captioned La veronese Valentina Black</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref24-wima-placecard.jpg</image:loc>
+      <image:title>Table place card reading Valentina Serugeri, Music Week Women in Music Awards 2024</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref24-wima-redcarpet-1.jpg</image:loc>
+      <image:title>On the Women in Music Awards 2024 red carpet, sponsor step-and-repeat backdrop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref24-wima-redcarpet-2.jpg</image:loc>
+      <image:title>On the Women in Music Awards 2024 red carpet, standing on the event's branded floor decal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref24-wima-redcarpet-3.jpg</image:loc>
+      <image:title>On the Women in Music Awards 2024 red carpet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref24-wima-venue-selfie.jpg</image:loc>
+      <image:title>Photo inside the Women in Music Awards 2024 venue, ballroom visible</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://valentinablack.com/assets/press-archive/ref24-wima-ballroom-interior.jpg</image:loc>
+      <image:title>Interior of the Women in Music Awards 2024 ballroom, Music Week branded stage screens</image:title>
+    </image:image>
   </url>
 </urlset>
